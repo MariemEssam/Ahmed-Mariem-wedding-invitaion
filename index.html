@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دعوة فرح أحمد ومريم</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<!-- ========== الجواب (غطا فوق الموقع، مش سكشن) ========== -->
+<div id="envelope">
+  <div class="flap left"></div>
+  <div class="flap right"></div>
+  <div class="flap bottom"></div>
+  <div class="flap top"></div>
+  <div class="light"></div>
+    <button id="seal" aria-label="افتح الدعوة"><svg viewBox="0 0 48 48" width="56" height="56" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="30" r="13"/><path d="M18 9h12l4 5-10 8-10-8z"/></svg></button>
+  <p class="hint">دوس على الختم عشان تفتح الدعوة</p>
+</div>
+
+<main>
+  <!-- ========== سكشن 1: الدعوة (صورة الخلفية: images/cover.jpg) ========== -->
+  <section class="invite">
+    <p>ومِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+    <h1>أحمد &amp; مريم</h1>
+    <p>بندعوكم تشاركونا فرحتنا</p>
+    <p class="date">الجمعة 26 مارس ٢٠٢٧ — الساعة 3 عصرا </p>
+    <!-- ميعاد العداد: سنة-شهر-يومTساعة:دقيقة -->
+    <div class="countdown" data-date="2027-03-27T15:00">
+      <div><b id="d">0</b><span>يوم</span></div>
+      <div><b id="h">0</b><span>ساعة</span></div>
+      <div><b id="m">0</b><span>دقيقة</span></div>
+      <div><b id="s">0</b><span>ثانية</span></div>
+    </div>
+  </section>
+
+  <!-- ========== سكشن 2: الآية ========== -->
+  <!--<section class="verse">
+    <img src="images/couple.jpg" alt="صورة العروسين" onerror="this.remove()">
+    <blockquote>
+      <p>﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ ﴾</p>
+      <cite>سورة الروم، الآية ٢١</cite>
+    </blockquote>
+  </section> !-->
+
+  <!-- ========== سكشن الآية التانية وملاحظة اللبس ========== -->
+  <section class="dress">
+    <p class="ayah">﴿ وَعَصَيْتُم مِّن بَعْدِ مَا أَرَاكُم مَّا تُحِبُّونَ ۚ مِنكُم مَّن يُرِيدُ الدُّنْيَا وَمِنكُم مَّن يُرِيدُ الْآخِرَةَ ۚ ثُمَّ صَرَفَكُمْ عَنْهُمْ لِيَبْتَلِيَكُمْ ۖ وَلَقَدْ عَفَا عَنكُمْ ۗ وَاللَّهُ ذُو فَضْلٍ عَلَى الْمُؤْمِنِينَ ﴾</p>
+    <cite>سورة آل عمران، من الآية ١٥٢</cite>
+    <p class="note">الرجاء الالتزام بلباس يرضي الله سبحانه وتعالى</p>
+  </section>
+
+  <!-- ========== سكشن 3: اللوكيشن ========== -->
+<section class="location">
+  <div class="info">
+    <h2>مكان الفرح</h2>
+    <h3>مسجد الدجوي</h3>
+    <p>الحي الثاني، ٦ أكتوبر، الجيزة</p>
+    <a href="https://maps.apple.com/place?coordinate=29.957447%2C30.955208&name=%D9%85%D8%B3%D8%AC%D8%AF+%D8%A7%D9%84%D8%AF%D8%AC%D9%88%D9%8A" target="_blank" rel="noopener">افتح الخريطة</a>
+  </div>
+  <iframe title="خريطة المكان" src="https://maps.google.com/maps?q=29.957447,30.955208&z=16&output=embed"></iframe>
+</section>
+
+<footer>
+  <p class="names">أحمد &amp; مريم</p>
+  <p>مستنيينكم تنوّرونا</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
